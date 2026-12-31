@@ -1,0 +1,613 @@
+pedido_id,data,cliente_id,cidade,categoria,produto,quantidade,preco_unitario,status
+1000,2025-08-27,88,Santos,Eletrônicos,Teclado,3,220,concluido
+1001,2025-07-12,196,Recife,Eletrônicos,Fone,3,150, CONCLUÍDO 
+1002,2025-11-03,91,Santos,Casa,Luminária,2,90,Cancelado
+1003,2025-05-27,165,Santos,Moda,Tênis,2,280,Concluído
+1004,2025-11-21,13,Belo Horizonte,Eletrônicos,Teclado,3,220,concluido
+1005,2025-09-13,71,São Paulo,Eletrônicos,Teclado,3,220,Cancelado
+1006,2025-10-05,39,Campinas,Moda,Tênis,2,280,Concluído
+1007,2025-09-29,137,Belo Horizonte,Casa,Luminária,3,90,Cancelado
+1008,2025-11-27,75,São Paulo,Casa,Luminária,2,90,Concluído
+1009,2025-09-08,96,Campinas,Casa,Luminária,1,90,concluido
+1010,2025-02-28,167,Curitiba,Moda,Camiseta,3,60,Concluído
+1011,2025-06-08,161,Recife,Moda,Tênis,2,280,Concluído
+1012,2025-08-21,28,Recife,Eletrônicos,Teclado,1,220,Concluído
+1013,2025-10-12,133,Santos,Moda,Tênis,3,280, CONCLUÍDO 
+1014,2025-07-04,114,São Paulo,Casa,Luminária,1,90,Concluído
+1015,2025-08-27,95,Recife,Casa,Panela,2,130, CONCLUÍDO 
+1016,2025-07-26,111,São Paulo,Casa,Panela,2,130,Concluído
+1017,2025-05-07,88,Belo Horizonte,Casa,Luminária,1,90,Concluído
+1018,2025-01-13,47,Recife,Moda,Tênis,1,280,Concluído
+1019,2025-06-08,133,São Paulo,Moda,Camiseta,2,60, CONCLUÍDO 
+1020,2025-05-30,82,Campinas,Moda,Tênis,3,280,Concluído
+1021,2025-02-08,19,Recife,Casa,Luminária,3,90,Concluído
+1022,2025-11-25,101,Belo Horizonte,Moda,Camiseta,1,60,concluido
+1023,2025-03-02,77,Sorocaba,Casa,Luminária,1,90,concluido
+1024,2025-12-17,18,Campinas,Casa,Luminária,1,90,Cancelado
+1025,2025-06-30,140,Santos,Casa,Panela,1,130,Cancelado
+1026,2025-04-06,144,Recife,Eletrônicos,Teclado,2,220,Concluído
+1027,2025-06-13,181,São Paulo,Eletrônicos,Fone,2,150,Concluído
+1028,2025-10-23,116,Santos,Moda,Camiseta,1,60,Cancelado
+1029,2025-06-29,144,Curitiba,Eletrônicos,Teclado,2,220,concluido
+1030,2025-02-04,130,Curitiba,Eletrônicos,Teclado,1,220,Concluído
+1031,2025-03-07,99,Sorocaba,Moda,Camiseta,1,60,Concluído
+1032,2025-03-05,118,Recife,Moda,Camiseta,1,60,Cancelado
+1033,2025-06-13,70,Curitiba,Moda,Tênis,2,280,Concluído
+1034,2025-06-02,97,Santos,Eletrônicos,Teclado,3,220,Concluído
+1035,2025-09-02,99,Santos,Eletrônicos,Fone,3,150,Concluído
+1036,2025-10-22,54,Belo Horizonte,Casa,Luminária,1,90,Concluído
+1037,2025-04-14,5,Campinas,Moda,Camiseta,3,60,Cancelado
+1038,2025-04-21,111,Campinas,Casa,Luminária,1,90,concluido
+1039,2025-03-31,132,Recife,Eletrônicos,Fone,3,150, CONCLUÍDO 
+1040,2025-08-13,184,Belo Horizonte,Eletrônicos,Fone,1,150,Concluído
+1041,2025-07-19,75,Campinas,Eletrônicos,Teclado,3,220, CONCLUÍDO 
+1042,2025-03-15,191,Curitiba,Moda,Camiseta,1,60,Concluído
+1043,2025-12-28,188,Sorocaba,Moda,Camiseta,1,60,Concluído
+1044,2025-12-20,199,Sorocaba,Eletrônicos,Fone,3,150,concluido
+1045,2025-03-23,179,São Paulo,Moda,Tênis,2,280,Concluído
+1046,2025-05-03,133,Campinas,Eletrônicos,Teclado,2,220,Concluído
+1047,2025-05-19,53,São Paulo,Moda,Tênis,3,280,Concluído
+1048,2025-01-25,167,Belo Horizonte,Eletrônicos,Fone,1,150,Concluído
+1049,2025-09-20,175,São Paulo,Casa,Panela,1,130,Concluído
+1050,2025-04-27,195,Santos,Moda,Tênis,2,280,Concluído
+1051,2025-03-05,46,Sorocaba,Moda,Camiseta,1,60,concluido
+1052,2025-04-19,102,Belo Horizonte,Moda,Camiseta,3,60,Concluído
+1053,2025-11-12,161,São Paulo,Casa,Luminária,3,90,concluido
+1054,2025-06-08,25,Santos,Moda,Camiseta,3,60,Concluído
+1055,2025-02-18,98,Santos,Moda,Camiseta,2,60,Cancelado
+1056,2025-12-17,185,Santos,Casa,Luminária,1,90,Concluído
+1057,2025-11-03,22,Recife,Eletrônicos,Teclado,1,220,Concluído
+1058,2025-03-02,120,Sorocaba,Eletrônicos,Teclado,3,220, CONCLUÍDO 
+1059,2025-08-20,157,Recife,Casa,Luminária,1,90,Concluído
+1060,2025-04-02,160,Santos,Eletrônicos,Teclado,1,220,Concluído
+1061,2025-12-07,174,Recife,Moda,Tênis,2,280,Concluído
+1062,2025-12-05,86,São Paulo,Eletrônicos,Fone,2,150,Cancelado
+1063,2025-07-13,50,Sorocaba,Eletrônicos,Fone,1,150,concluido
+1064,2025-12-17,22,Belo Horizonte,Moda,Tênis,1,280,Concluído
+1065,2025-03-12,165,Campinas,Casa,Luminária,1,90,Concluído
+1066,2025-08-07,34,Sorocaba,Moda,Tênis,1,280,Concluído
+1067,2025-07-17,5,Curitiba,Casa,Luminária,1,90,Concluído
+1068,2025-06-06,119,Santos,Moda,Camiseta,3,60,Concluído
+1069,2025-12-26,101,Recife,Moda,Camiseta,3,60,Cancelado
+1070,2025-06-29,37,Belo Horizonte,Casa,Luminária,1,90,Concluído
+1071,2025-12-13,84,Sorocaba,Casa,Panela,1,130,Concluído
+1072,2025-11-23,21,São Paulo,Moda,Tênis,3,280,Concluído
+1073,2025-09-09,20,Recife,Casa,Panela,3,130,Cancelado
+1074,2025-04-28,161,Curitiba,Eletrônicos,Teclado,3,220,concluido
+1075,2025-09-27,27,Recife,Casa,Panela,2,130,Concluído
+1076,2025-11-01,93,Recife,Moda,Tênis,2,280,concluido
+1077,2025-01-23,28,Santos,Eletrônicos,Fone,2,150,Concluído
+1078,2025-05-04,74,Santos,Casa,Luminária,2,90,Concluído
+1079,2025-03-08,138,Sorocaba,Casa,Luminária,1,90,Cancelado
+1080,2025-11-08,97,Recife,Moda,Tênis,1,280,Concluído
+1081,2025-06-28,131,Sorocaba,Moda,Tênis,3,280,Concluído
+1082,2025-01-27,58,Sorocaba,Moda,Tênis,3,280,Concluído
+1083,2025-07-03,173,Belo Horizonte,Casa,Panela,1,130,concluido
+1084,2025-08-15,146,Curitiba,Casa,Luminária,1,90,Cancelado
+1085,2025-12-17,192,Sorocaba,Moda,Camiseta,3,60,Concluído
+1086,2025-12-30,160,Belo Horizonte,Casa,Panela,3,130,Concluído
+1087,2025-01-19,20,Santos,Moda,Tênis,2,280,Concluído
+1088,2025-01-03,115,Santos,Eletrônicos,Teclado,2,220,Concluído
+1089,2025-12-02,160,Santos,Moda,Tênis,2,280,Concluído
+1090,2025-11-05,24,Recife,Eletrônicos,Teclado,1,220,Concluído
+1091,2025-09-24,84,Belo Horizonte,Casa,Panela,3,130,concluido
+1092,2025-09-27,180,Recife,Moda,Camiseta,3,60,Concluído
+1093,2025-07-14,63,Campinas,Moda,Camiseta,1,60,Concluído
+1094,2025-07-22,88,Recife,Eletrônicos,Teclado,2,220,concluido
+1095,2025-12-13,188,Campinas,Eletrônicos,Teclado,3,220,Concluído
+1096,2025-08-26,198,São Paulo,Eletrônicos,Fone,3,150,Cancelado
+1097,2025-04-09,171,Belo Horizonte,Casa,Luminária,2,90,Concluído
+1098,2025-01-12,138,Santos,Casa,Panela,1,130,Concluído
+1099,2025-06-07,60,Belo Horizonte,Moda,Tênis,2,280,Concluído
+1100,2025-07-08,184,Recife,Eletrônicos,Fone,3,150,Concluído
+1101,2025-01-17,176,Curitiba,Casa,Panela,1,130, CONCLUÍDO 
+1102,2025-08-31,200,São Paulo,Eletrônicos,Fone,2,150,concluido
+1103,2025-09-06,180,Belo Horizonte,Casa,Luminária,1,90,Concluído
+1104,2025-11-08,156,Recife,Casa,Luminária,1,90,Cancelado
+1105,2025-11-28,8,São Paulo,Eletrônicos,Teclado,1,220,Concluído
+1106,2025-12-24,161,Belo Horizonte,Moda,Tênis,1,280, CONCLUÍDO 
+1107,2025-09-02,161,Belo Horizonte,Eletrônicos,Fone,3,150, CONCLUÍDO 
+1108,2025-10-27,168,Santos,Moda,Tênis,1,280,Concluído
+1109,2025-09-12,101,Santos,Eletrônicos,Fone,3,150,concluido
+1110,2025-06-13,32,Recife,Eletrônicos,Teclado,3,220,Concluído
+1111,2025-02-06,142,Santos,Eletrônicos,Fone,3,150,concluido
+1112,2025-01-26,124,São Paulo,Casa,Luminária,1,90,Cancelado
+1113,2025-05-31,35,Campinas,Casa,Panela,1,130,Concluído
+1114,2025-08-05,92,Santos,Casa,Panela,3,130,concluido
+1115,2025-06-12,30,Sorocaba,Moda,Tênis,3,280,Concluído
+1116,2025-07-16,140,Sorocaba,Casa,Panela,2,130,Cancelado
+1117,2025-06-18,102,Curitiba,Eletrônicos,Fone,2,150,Concluído
+1118,2025-12-22,27,Belo Horizonte,Eletrônicos,Fone,1,150,Concluído
+1119,2025-10-14,123,Campinas,Casa,Luminária,2,90,Concluído
+1120,2025-11-03,44,Belo Horizonte,Eletrônicos,Fone,2,150,Concluído
+1121,2025-04-20,84,Santos,Moda,Camiseta,2,60,Concluído
+1122,2025-05-09,114,Curitiba,Eletrônicos,Teclado,3,220,concluido
+1123,2025-08-14,64,Sorocaba,Casa,Panela,3,130,Concluído
+1124,2025-07-13,126,Santos,Eletrônicos,Fone,2,150,Concluído
+1125,2025-07-23,178,São Paulo,Moda,Tênis,3,280,Concluído
+1126,2025-04-09,160,Sorocaba,Moda,Tênis,1,280, CONCLUÍDO 
+1127,2025-01-16,24,São Paulo,Casa,Luminária,1,90, CONCLUÍDO 
+1128,2025-01-29,57,Santos,Moda,Camiseta,2,60,Concluído
+1129,2025-01-25,149,Belo Horizonte,Moda,Camiseta,1,60, CONCLUÍDO 
+1130,2025-06-01,75,Curitiba,Moda,Tênis,1,280,concluido
+1131,2025-07-05,73,Santos,Moda,Camiseta,3,60,Cancelado
+1132,2025-06-04,63,Recife,Casa,Panela,3,130,concluido
+1133,2025-12-04,129,Campinas,Moda,Camiseta,1,60,Concluído
+1134,2025-06-20,33,Curitiba,Moda,Tênis,1,280, CONCLUÍDO 
+1135,2025-12-16,112,Sorocaba,Moda,Tênis,3,280,Cancelado
+1136,2025-07-03,90,Recife,Casa,Luminária,2,90,Concluído
+1137,2025-01-16,87,Santos,Moda,Tênis,2,280,Concluído
+1138,2025-03-31,182,Belo Horizonte,Eletrônicos,Fone,1,150,Concluído
+1139,2025-03-12,99,Belo Horizonte,Eletrônicos,Fone,2,150,Concluído
+1140,2025-04-09,49,Recife,Eletrônicos,Fone,3,150,concluido
+1141,2025-05-29,135,Recife,Casa,Panela,3,130,Concluído
+1142,2025-09-29,108,Belo Horizonte,Moda,Camiseta,2,60, CONCLUÍDO 
+1143,2025-07-13,154,Curitiba,Eletrônicos,Fone,3,150,Concluído
+1144,2025-04-22,118,São Paulo,Casa,Panela,3,130,Concluído
+1145,2025-11-06,107,Santos,Casa,Luminária,1,90,Concluído
+1146,2025-08-18,127,Campinas,Moda,Tênis,1,280,Concluído
+1147,2025-04-05,5,Curitiba,Eletrônicos,Fone,3,150,Concluído
+1148,2025-02-21,120,Santos,Casa,Luminária,1,90,Concluído
+1149,2025-07-11,127,Curitiba,Eletrônicos,Teclado,3,220,concluido
+1150,2025-12-26,153,Curitiba,Moda,Camiseta,3,60,concluido
+1151,2025-08-16,157,Santos,Eletrônicos,Teclado,3,220,Concluído
+1152,2025-10-23,89,Curitiba,Casa,Panela,2,130,concluido
+1153,2025-02-09,197,Sorocaba,Casa,Panela,1,130,concluido
+1154,2025-08-21,70,São Paulo,Moda,Tênis,1,280,Concluído
+1155,2025-12-18,98,Belo Horizonte,Casa,Panela,3,130,Concluído
+1156,2025-03-30,83,São Paulo,Eletrônicos,Teclado,3,220,Concluído
+1157,2025-07-17,161,Sorocaba,Eletrônicos,Teclado,3,220, CONCLUÍDO 
+1158,2025-01-21,75,Belo Horizonte,Eletrônicos,Fone,1,150,Concluído
+1159,2025-10-06,143,Curitiba,Moda,Tênis,3,280,Cancelado
+1160,2025-05-24,161,Campinas,Moda,Tênis,1,280,Concluído
+1161,2025-03-27,172,Santos,Eletrônicos,Teclado,1,220,Concluído
+1162,2025-07-13,6,Recife,Eletrônicos,Teclado,2,220,Cancelado
+1163,2025-04-03,48,Campinas,Casa,Panela,3,130,Concluído
+1164,2025-11-26,60,Curitiba,Moda,Tênis,2,280,Concluído
+1165,2025-07-20,178,Belo Horizonte,Eletrônicos,Fone,1,150,Concluído
+1166,2025-06-14,144,Campinas,Moda,Camiseta,3,60,Cancelado
+1167,2025-10-10,82,Santos,Casa,Luminária,1,90,Concluído
+1168,2025-11-09,141,Recife,Eletrônicos,Teclado,2,220,Concluído
+1169,2025-03-22,100,Campinas,Casa,Panela,1,130,Concluído
+1170,2025-05-09,41,Santos,Eletrônicos,Fone,1,150,Concluído
+1171,2025-11-18,69,Santos,Moda,Tênis,2,280,Cancelado
+1172,2025-07-03,109,Belo Horizonte,Moda,Tênis,1,280,Cancelado
+1173,2025-07-24,66,Belo Horizonte,Casa,Luminária,3,90,Concluído
+1174,2025-03-20,119,Curitiba,Moda,Tênis,2,280,Concluído
+1175,2025-04-20,65,Sorocaba,Moda,Camiseta,1,60,Cancelado
+1176,2025-01-23,113,Sorocaba,Eletrônicos,Fone,3,150, CONCLUÍDO 
+1177,2025-11-11,96,Belo Horizonte,Casa,Luminária,3,90,concluido
+1178,2025-09-03,181,Sorocaba,Eletrônicos,Teclado,3,220,Concluído
+1179,2025-04-27,21,Campinas,Eletrônicos,Teclado,2,220,Cancelado
+1180,2025-12-08,87,São Paulo,Moda,Tênis,1,280,Cancelado
+1181,2025-04-18,9,São Paulo,Moda,Camiseta,1,60,Concluído
+1182,2025-04-07,104,Recife,Moda,Camiseta,1,60,Concluído
+1183,2025-08-20,77,Recife,Moda,Camiseta,1,60,concluido
+1184,2025-12-23,61,Santos,Casa,Luminária,2,90,Concluído
+1185,2025-04-16,23,Campinas,Eletrônicos,Fone,3,150,Concluído
+1186,2025-04-11,98,São Paulo,Eletrônicos,Teclado,1,220,Concluído
+1187,2025-06-20,169,Santos,Casa,Panela,1,130,Concluído
+1188,2025-11-30,96,Belo Horizonte,Casa,Luminária,3,90,Concluído
+1189,2025-04-01,187,Santos,Moda,Camiseta,1,60,Concluído
+1190,2025-03-11,31,Curitiba,Moda,Tênis,1,280,Concluído
+1191,2025-02-02,2,Belo Horizonte,Eletrônicos,Teclado,1,220,Concluído
+1192,2025-09-15,125,Santos,Eletrônicos,Fone,1,150,Concluído
+1193,2025-09-08,170,Santos,Eletrônicos,Teclado,1,220,Cancelado
+1194,2025-06-17,33,Belo Horizonte,Casa,Panela,3,130,Cancelado
+1195,2025-04-01,184,Santos,Eletrônicos,Fone,2,150,concluido
+1196,2025-01-29,73,Recife,Moda,Tênis,3,280,Concluído
+1197,2025-02-11,121,Campinas,Casa,Panela,1,130,Concluído
+1198,2025-10-28,16,Belo Horizonte,Casa,Luminária,1,90,Concluído
+1199,2025-09-14,34,Curitiba,Casa,Luminária,3,90,concluido
+1200,2025-10-29,64,São Paulo,Eletrônicos,Teclado,3,220,Concluído
+1201,2025-10-11,29,Curitiba,Eletrônicos,Fone,3,150,Concluído
+1202,2025-02-14,199,Sorocaba,Moda,Tênis,1,280,Concluído
+1203,2025-07-30,117,Campinas,Casa,Panela,1,130,Cancelado
+1204,2025-06-01,108,Sorocaba,Eletrônicos,Teclado,2,220,Concluído
+1205,2025-06-13,119,São Paulo,Moda,Camiseta,1,60,concluido
+1206,2025-03-11,4,São Paulo,Moda,Tênis,2,280,Concluído
+1207,2025-11-03,51,Curitiba,Moda,Tênis,2,280,Concluído
+1208,2025-10-02,136,Santos,Casa,Luminária,3,90,Concluído
+1209,2025-09-19,197,Sorocaba,Eletrônicos,Teclado,2,220,Concluído
+1210,2025-01-13,160,Campinas,Moda,Camiseta,2,60,Concluído
+1211,2025-10-09,178,Curitiba,Moda,Camiseta,2,60,concluido
+1212,2025-05-12,193,Sorocaba,Casa,Luminária,1,90,Concluído
+1213,2025-12-25,183,Sorocaba,Moda,Tênis,1,280,Concluído
+1214,2025-08-24,176,Curitiba,Moda,Tênis,2,280,Concluído
+1215,2025-08-27,147,Santos,Eletrônicos,Teclado,3,220,Concluído
+1216,2025-10-12,181,Curitiba,Casa,Luminária,3,90, CONCLUÍDO 
+1217,2025-01-02,41,Santos,Casa,Luminária,3,90,Concluído
+1218,2025-12-27,76,Recife,Eletrônicos,Teclado,3,220,Cancelado
+1219,2025-08-17,64,Campinas,Casa,Luminária,2,90,Concluído
+1220,2025-01-04,121,Curitiba,Casa,Luminária,3,90,Concluído
+1221,2025-05-04,76,Campinas,Eletrônicos,Fone,2,150,Concluído
+1222,2025-04-23,137,São Paulo,Eletrônicos,Fone,2,150,Cancelado
+1223,2025-03-14,20,Santos,Moda,Camiseta,3,60,Cancelado
+1224,2025-06-24,41,Belo Horizonte,Casa,Luminária,1,90,Concluído
+1225,2025-06-15,52,São Paulo,Eletrônicos,Fone,1,150,Concluído
+1226,2025-03-31,131,Curitiba,Eletrônicos,Teclado,2,220,Concluído
+1227,2025-02-19,59,Campinas,Eletrônicos,Fone,3,150,Cancelado
+1228,2025-02-08,197,Curitiba,Moda,Tênis,3,280,Cancelado
+1229,2025-05-30,28,Belo Horizonte,Casa,Luminária,1,90,Concluído
+1230,2025-10-26,170,Recife,Casa,Luminária,2,90,Concluído
+1231,2025-01-30,51,Santos,Casa,Luminária,1,90,Cancelado
+1232,2025-07-11,148,Recife,Casa,Panela,1,130,Concluído
+1233,2025-02-10,153,São Paulo,Moda,Camiseta,3,60,Concluído
+1234,2025-05-30,25,Sorocaba,Casa,Panela,3,130,Concluído
+1235,2025-03-06,170,Curitiba,Casa,Luminária,1,90,Concluído
+1236,2025-03-09,50,Belo Horizonte,Eletrônicos,Fone,3,150,Cancelado
+1237,2025-09-30,68,Santos,Casa,Panela,2,130,Concluído
+1238,2025-04-19,33,São Paulo,Eletrônicos,Fone,3,150,Cancelado
+1239,2025-04-30,104,Sorocaba,Eletrônicos,Teclado,2,220,Concluído
+1240,2025-10-29,87,Campinas,Casa,Panela,1,130,Concluído
+1241,2025-02-02,97,Recife,Eletrônicos,Teclado,3,220,Concluído
+1242,2025-12-17,42,Sorocaba,Casa,Panela,1,130,Concluído
+1243,2025-02-27,184,São Paulo,Casa,Luminária,1,90,concluido
+1244,2025-12-21,81,Santos,Eletrônicos,Fone,2,150,Concluído
+1245,2025-02-22,164,Recife,Moda,Tênis,3,280,Concluído
+1246,2025-10-30,185,Curitiba,Moda,Camiseta,2,60,Concluído
+1247,2025-01-21,159,Curitiba,Moda,Camiseta,2,60, CONCLUÍDO 
+1248,2025-10-29,43,Sorocaba,Casa,Panela,3,130,Concluído
+1249,2025-10-03,1,Santos,Eletrônicos,Teclado,3,220,Concluído
+1250,2025-05-26,92,Recife,Moda,Camiseta,1,60,Concluído
+1251,2025-07-01,79,Sorocaba,Moda,Tênis,3,280,Concluído
+1252,2025-09-20,93,Campinas,Casa,Panela,2,130,Concluído
+1253,2025-08-13,191,Santos,Eletrônicos,Fone,2,150,Concluído
+1254,2025-12-26,170,Curitiba,Eletrônicos,Teclado,1,220,Concluído
+1255,2025-09-30,150,Sorocaba,Eletrônicos,Teclado,3,220,Concluído
+1256,2025-03-04,61,Campinas,Moda,Tênis,3,280,Concluído
+1257,2025-05-24,81,Belo Horizonte,Moda,Tênis,2,280,concluido
+1258,2025-09-22,182,Campinas,Casa,Panela,2,130,concluido
+1259,2025-09-12,82,Santos,Casa,Luminária,2,90,Concluído
+1260,2025-04-29,134,São Paulo,Moda,Camiseta,2,60,concluido
+1261,2025-11-20,66,Recife,Eletrônicos,Fone,1,150, CONCLUÍDO 
+1262,2025-10-02,50,Belo Horizonte,Moda,Tênis,3,280,Concluído
+1263,2025-10-07,28,Sorocaba,Moda,Camiseta,1,60,concluido
+1264,2025-09-28,41,Belo Horizonte,Moda,Tênis,2,280,concluido
+1265,2025-08-01,123,Recife,Moda,Tênis,1,280,concluido
+1266,2025-09-20,196,Santos,Eletrônicos,Fone,2,150,concluido
+1267,2025-07-16,81,Curitiba,Casa,Luminária,3,90,concluido
+1268,2025-03-06,188,Recife,Casa,Luminária,3,90,Concluído
+1269,2025-09-15,98,Santos,Moda,Tênis,2,280,Concluído
+1270,2025-05-28,183,Belo Horizonte,Moda,Camiseta,3,60, CONCLUÍDO 
+1271,2025-01-08,149,Belo Horizonte,Moda,Tênis,3,280, CONCLUÍDO 
+1272,2025-08-17,92,Curitiba,Eletrônicos,Fone,1,150,concluido
+1273,2025-04-22,52,Santos,Casa,Luminária,2,90,Concluído
+1274,2025-08-28,164,Campinas,Eletrônicos,Fone,3,150,Concluído
+1275,2025-01-15,68,Santos,Casa,Luminária,3,90, CONCLUÍDO 
+1276,2025-09-13,155,Curitiba,Eletrônicos,Fone,1,150,Concluído
+1277,2025-04-15,39,Belo Horizonte,Casa,Panela,1,130,Concluído
+1278,2025-11-17,187,Campinas,Casa,Panela,3,130,Concluído
+1279,2025-08-03,159,Sorocaba,Moda,Camiseta,1,60,Cancelado
+1280,2025-06-15,23,Curitiba,Eletrônicos,Teclado,3,220,Concluído
+1281,2025-07-04,111,Sorocaba,Eletrônicos,Fone,2,150,concluido
+1282,2025-01-01,199,São Paulo,Moda,Tênis,3,280,Concluído
+1283,2025-09-07,146,São Paulo,Eletrônicos,Fone,3,150,Concluído
+1284,2025-03-06,85,Sorocaba,Eletrônicos,Fone,1,150,concluido
+1285,2025-04-29,158,Curitiba,Moda,Camiseta,3,60, CONCLUÍDO 
+1286,2025-05-25,65,Sorocaba,Moda,Camiseta,3,60, CONCLUÍDO 
+1287,2025-03-23,179,Sorocaba,Eletrônicos,Fone,1,150,Cancelado
+1288,2025-04-29,31,Campinas,Moda,Camiseta,2,60,Concluído
+1289,2025-03-24,1,São Paulo,Casa,Luminária,2,90, CONCLUÍDO 
+1290,2025-05-04,131,Recife,Eletrônicos,Fone,3,150,Concluído
+1291,2025-01-24,173,Sorocaba,Eletrônicos,Fone,3,150,Concluído
+1292,2025-01-16,19,Campinas,Casa,Panela,2,130,concluido
+1293,2025-04-30,151,Sorocaba,Casa,Luminária,2,90, CONCLUÍDO 
+1294,2025-04-23,74,Campinas,Moda,Camiseta,1,60,Concluído
+1295,2025-12-18,24,Recife,Casa,Panela,1,130,Concluído
+1296,2025-01-17,165,São Paulo,Eletrônicos,Fone,2,150,Cancelado
+1297,2025-12-27,131,Sorocaba,Moda,Camiseta,2,60,Concluído
+1298,2025-12-14,196,Belo Horizonte,Eletrônicos,Teclado,3,220,Concluído
+1299,2025-06-22,132,Belo Horizonte,Casa,Luminária,1,90,concluido
+1300,2025-09-30,111,Campinas,Eletrônicos,Teclado,3,220,concluido
+1301,2025-07-13,10,Belo Horizonte,Casa,Luminária,2,90,Concluído
+1302,2025-04-16,84,Sorocaba,Casa,Luminária,3,90, CONCLUÍDO 
+1303,2025-02-27,78,Recife,Casa,Panela,1,130,Concluído
+1304,2025-06-14,113,Curitiba,Eletrônicos,Fone,3,150,Concluído
+1305,2025-01-04,43,Curitiba,Casa,Luminária,3,90,concluido
+1306,2025-11-03,179,São Paulo,Moda,Camiseta,2,60,Concluído
+1307,2025-06-23,12,Campinas,Moda,Tênis,1,280,Concluído
+1308,2025-04-20,136,São Paulo,Casa,Luminária,1,90,Concluído
+1309,2025-02-08,85,Santos,Casa,Luminária,1,90,Concluído
+1310,2025-03-07,65,Campinas,Casa,Panela,2,130,Concluído
+1311,2025-05-05,53,Belo Horizonte,Casa,Luminária,2,90,Concluído
+1312,2025-01-12,186,Curitiba,Moda,Tênis,1,280,Concluído
+1313,2025-06-17,124,Campinas,Eletrônicos,Fone,1,150,Cancelado
+1314,2025-02-07,164,Curitiba,Moda,Tênis,2,280,Cancelado
+1315,2025-03-18,81,São Paulo,Casa,Luminária,1,90,Cancelado
+1316,2025-12-01,162,Belo Horizonte,Eletrônicos,Teclado,1,220,Cancelado
+1317,2025-07-13,99,Campinas,Eletrônicos,Fone,3,150,Concluído
+1318,2025-10-18,117,Santos,Moda,Camiseta,1,60,Concluído
+1319,2025-12-25,21,Recife,Eletrônicos,Fone,3,150,Concluído
+1320,2025-09-01,82,Santos,Casa,Luminária,2,90,concluido
+1321,2025-10-20,187,Recife,Casa,Panela,2,130,Concluído
+1322,2025-12-20,114,Campinas,Eletrônicos,Fone,2,150,concluido
+1323,2025-05-15,65,Belo Horizonte,Casa,Panela,2,130,Concluído
+1324,2025-04-22,34,Santos,Casa,Luminária,3,90,Concluído
+1325,2025-10-12,113,Recife,Moda,Camiseta,3,60,Concluído
+1326,2025-12-21,186,Sorocaba,Casa,Panela,2,130,concluido
+1327,2025-08-28,190,Recife,Moda,Camiseta,2,60,Cancelado
+1328,2025-12-24,1,Curitiba,Moda,Tênis,1,280,concluido
+1329,2025-01-31,6,Campinas,Moda,Tênis,3,280,Cancelado
+1330,2025-03-16,94,Santos,Eletrônicos,Fone,1,150, CONCLUÍDO 
+1331,2025-11-18,176,Belo Horizonte,Moda,Camiseta,2,60,Concluído
+1332,2025-09-03,33,Santos,Eletrônicos,Fone,3,150,Concluído
+1333,2025-03-29,194,São Paulo,Eletrônicos,Teclado,3,220,Cancelado
+1334,2025-12-06,119,Belo Horizonte,Moda,Camiseta,3,60,Concluído
+1335,2025-05-23,163,Santos,Eletrônicos,Fone,2,150,Concluído
+1336,2025-09-24,122,Belo Horizonte,Casa,Panela,2,130,Concluído
+1337,2025-02-16,24,Belo Horizonte,Eletrônicos,Fone,3,150, CONCLUÍDO 
+1338,2025-09-15,61,Recife,Eletrônicos,Fone,3,150,Concluído
+1339,2025-07-04,93,Santos,Moda,Tênis,3,280,Concluído
+1340,2025-02-11,76,Recife,Casa,Panela,2,130,Concluído
+1341,2025-12-17,105,Belo Horizonte,Casa,Luminária,1,90,Concluído
+1342,2025-06-29,69,Sorocaba,Casa,Luminária,1,90,Cancelado
+1343,2025-03-23,162,Campinas,Eletrônicos,Fone,3,150,Concluído
+1344,2025-12-28,175,Belo Horizonte,Casa,Panela,2,130,Concluído
+1345,2025-05-14,8,Sorocaba,Eletrônicos,Fone,2,150,Cancelado
+1346,2025-08-30,9,Sorocaba,Casa,Panela,3,130,Concluído
+1347,2025-05-22,10,Campinas,Casa,Panela,3,130, CONCLUÍDO 
+1348,2025-04-14,12,São Paulo,Moda,Camiseta,3,60,Concluído
+1349,2025-01-26,184,Belo Horizonte,Moda,Tênis,2,280,Concluído
+1350,2025-12-28,13,Sorocaba,Moda,Camiseta,3,60,Concluído
+1351,2025-07-07,58,Sorocaba,Moda,Camiseta,3,60,Concluído
+1352,2025-02-16,142,Santos,Moda,Tênis,3,280,Cancelado
+1353,2025-05-13,189,Curitiba,Casa,Panela,1,130, CONCLUÍDO 
+1354,2025-05-22,109,Belo Horizonte,Eletrônicos,Teclado,3,220,Cancelado
+1355,2025-10-06,97,Santos,Casa,Panela,2,130,Concluído
+1356,2025-03-13,79,São Paulo,Eletrônicos,Fone,1,150,Concluído
+1357,2025-09-22,90,Sorocaba,Casa,Panela,3,130,concluido
+1358,2025-04-26,32,Belo Horizonte,Eletrônicos,Fone,1,150,Cancelado
+1359,2025-05-20,104,Curitiba,Moda,Camiseta,3,60,Cancelado
+1360,2025-07-25,10,Campinas,Eletrônicos,Fone,1,150,Concluído
+1361,2025-02-24,114,Campinas,Eletrônicos,Fone,3,150,Concluído
+1362,2025-10-18,41,Santos,Casa,Panela,3,130,concluido
+1363,2025-08-17,190,São Paulo,Casa,Panela,2,130,Concluído
+1364,2025-05-29,88,Curitiba,Casa,Luminária,3,90,Concluído
+1365,2025-02-15,109,Campinas,Eletrônicos,Teclado,1,220,Concluído
+1366,2025-03-05,135,Sorocaba,Eletrônicos,Teclado,2,220,Concluído
+1367,2025-11-26,34,Recife,Moda,Tênis,3,280,Concluído
+1368,2025-08-03,100,Santos,Moda,Camiseta,2,60,Concluído
+1369,2025-04-12,199,São Paulo,Moda,Camiseta,2,60,Concluído
+1370,2025-12-22,14,Recife,Moda,Camiseta,2,60,Concluído
+1371,2025-08-12,11,Curitiba,Moda,Tênis,3,280,Concluído
+1372,2025-04-14,96,Recife,Casa,Panela,1,130, CONCLUÍDO 
+1373,2025-09-30,157,Belo Horizonte,Moda,Tênis,2,280,concluido
+1374,2025-10-09,127,Campinas,Eletrônicos,Teclado,2,220,concluido
+1375,2025-12-06,193,Curitiba,Moda,Tênis,2,280,Concluído
+1376,2025-05-15,102,São Paulo,Casa,Panela,3,130,Concluído
+1377,2025-08-07,150,Campinas,Casa,Luminária,1,90,Concluído
+1378,2025-02-11,150,Sorocaba,Casa,Panela,3,130,Concluído
+1379,2025-02-06,192,Recife,Casa,Luminária,1,90,Concluído
+1380,2025-04-30,106,Sorocaba,Casa,Luminária,3,90, CONCLUÍDO 
+1381,2025-11-02,36,Recife,Eletrônicos,Teclado,2,220,Concluído
+1382,2025-05-23,55,Sorocaba,Moda,Camiseta,1,60,Concluído
+1383,2025-10-30,142,Sorocaba,Moda,Tênis,1,280,Concluído
+1384,2025-08-01,150,São Paulo,Eletrônicos,Teclado,3,220,Concluído
+1385,2025-04-12,49,Campinas,Casa,Panela,2,130,Concluído
+1386,2025-05-06,79,Recife,Eletrônicos,Fone,1,150, CONCLUÍDO 
+1387,2025-03-08,55,Campinas,Eletrônicos,Fone,1,150,Concluído
+1388,2025-11-11,74,Belo Horizonte,Moda,Camiseta,1,60, CONCLUÍDO 
+1389,2025-05-14,100,Curitiba,Eletrônicos,Teclado,2,220,Cancelado
+1390,2025-06-22,123,Santos,Casa,Panela,3,130,Cancelado
+1391,2025-05-11,93,Recife,Casa,Panela,1,130,Concluído
+1392,2025-06-21,99,Santos,Casa,Luminária,2,90,Concluído
+1393,2025-08-23,168,Belo Horizonte,Moda,Tênis,1,280,Concluído
+1394,2025-01-26,170,Recife,Eletrônicos,Teclado,3,220,Cancelado
+1395,2025-02-28,63,São Paulo,Eletrônicos,Teclado,2,220,Concluído
+1396,2025-08-18,188,Santos,Moda,Tênis,2,280,Concluído
+1397,2025-03-20,34,Sorocaba,Casa,Luminária,1,90,Concluído
+1398,2025-10-07,81,São Paulo,Casa,Panela,3,130,concluido
+1399,2025-09-28,36,Sorocaba,Moda,Camiseta,3,60,Concluído
+1400,2025-10-08,29,Campinas,Moda,Tênis,3,280, CONCLUÍDO 
+1401,2025-12-17,56,Campinas,Casa,Luminária,3,90,Concluído
+1402,2025-12-26,87,Curitiba,Eletrônicos,Fone,1,150, CONCLUÍDO 
+1403,2025-07-31,76,Recife,Casa,Panela,3,130,Concluído
+1404,2025-07-28,115,Campinas,Moda,Camiseta,3,60,Concluído
+1405,2025-11-24,104,Recife,Eletrônicos,Fone,3,150,Concluído
+1406,2025-05-04,150,Sorocaba,Eletrônicos,Fone,2,150,Concluído
+1407,2025-07-25,83,Santos,Eletrônicos,Fone,2,150,Cancelado
+1408,2025-09-27,139,São Paulo,Casa,Panela,3,130,Concluído
+1409,2025-03-30,185,São Paulo,Casa,Luminária,1,90,concluido
+1410,2025-12-20,20,Campinas,Eletrônicos,Teclado,2,220,Concluído
+1411,2025-05-28,93,Sorocaba,Eletrônicos,Fone,1,150, CONCLUÍDO 
+1412,2025-07-16,161,Curitiba,Eletrônicos,Teclado,1,220,Concluído
+1413,2025-04-11,28,São Paulo,Eletrônicos,Fone,3,150,Concluído
+1414,2025-05-28,170,Curitiba,Moda,Camiseta,2,60,Concluído
+1415,2025-10-15,128,Santos,Eletrônicos,Fone,3,150,Concluído
+1416,2025-08-13,171,Sorocaba,Casa,Panela,3,130,Concluído
+1417,2025-11-10,174,Santos,Casa,Luminária,1,90,concluido
+1418,2025-08-08,26,São Paulo,Casa,Panela,3,130,Cancelado
+1419,2025-12-22,89,São Paulo,Eletrônicos,Teclado,3,220,Concluído
+1420,2025-01-17,165,Sorocaba,Moda,Tênis,3,280,Concluído
+1421,2025-12-27,48,Campinas,Casa,Luminária,2,90,Concluído
+1422,2025-11-10,80,Recife,Casa,Panela,3,130,Cancelado
+1423,2025-10-10,148,Campinas,Moda,Camiseta,3,60,Concluído
+1424,2025-05-03,160,Santos,Moda,Camiseta,3,60,concluido
+1425,2025-02-27,197,Campinas,Moda,Tênis,2,280,concluido
+1426,2025-01-26,198,Sorocaba,Casa,Luminária,1,90,Concluído
+1427,2025-02-05,57,Santos,Casa,Panela,3,130,Concluído
+1428,2025-06-25,177,Recife,Casa,Panela,1,130, CONCLUÍDO 
+1429,2025-03-27,122,Campinas,Eletrônicos,Fone,2,150, CONCLUÍDO 
+1430,2025-06-16,45,Belo Horizonte,Moda,Camiseta,3,60,Concluído
+1431,2025-06-23,12,Santos,Casa,Luminária,2,90,Cancelado
+1432,2025-11-04,80,Campinas,Moda,Camiseta,3,60,Concluído
+1433,2025-07-16,52,Santos,Casa,Panela,3,130,concluido
+1434,2025-04-19,44,Santos,Moda,Tênis,2,280, CONCLUÍDO 
+1435,2025-10-18,47,Campinas,Moda,Camiseta,1,60,Cancelado
+1436,2025-02-09,128,Campinas,Casa,Panela,3,130,Concluído
+1437,2025-02-14,90,São Paulo,Eletrônicos,Fone,2,150,Concluído
+1438,2025-11-02,163,São Paulo,Eletrônicos,Teclado,2,220,Concluído
+1439,2025-04-07,195,Sorocaba,Eletrônicos,Fone,3,150,Cancelado
+1440,2025-10-30,34,Campinas,Moda,Camiseta,1,60,Concluído
+1441,2025-05-19,15,São Paulo,Eletrônicos,Fone,3,150,Concluído
+1442,2025-07-12,166,Recife,Eletrônicos,Fone,2,150, CONCLUÍDO 
+1443,2025-05-30,177,Campinas,Eletrônicos,Teclado,2,220,Concluído
+1444,2025-06-01,90,Curitiba,Moda,Tênis,2,280,Concluído
+1445,2025-06-03,160,Recife,Eletrônicos,Fone,1,150,Concluído
+1446,2025-10-19,169,Curitiba,Moda,Camiseta,1,60,concluido
+1447,2025-11-18,16,Belo Horizonte,Casa,Panela,3,130,Concluído
+1448,2025-06-15,138,Curitiba,Moda,Camiseta,3,60,Concluído
+1449,2025-04-01,58,Campinas,Moda,Tênis,2,280,concluido
+1450,2025-02-26,125,Belo Horizonte,Casa,Panela,1,130,concluido
+1451,2025-07-24,137,Curitiba,Casa,Panela,1,130,Concluído
+1452,2025-06-08,18,Belo Horizonte,Eletrônicos,Fone,1,150,Concluído
+1453,2025-10-09,48,Recife,Moda,Tênis,3,280,Concluído
+1454,2025-12-17,95,Santos,Eletrônicos,Teclado,2,220,concluido
+1455,2025-12-06,99,Belo Horizonte,Moda,Tênis,2,280,concluido
+1456,2025-02-13,15,Campinas,Moda,Tênis,2,280,Concluído
+1457,2025-05-03,99,Santos,Casa,Panela,2,130,Cancelado
+1458,2025-08-03,37,Campinas,Casa,Luminária,1,90,Concluído
+1459,2025-08-24,87,Campinas,Casa,Luminária,3,90,concluido
+1460,2025-03-20,114,Belo Horizonte,Moda,Camiseta,1,60,Cancelado
+1461,2025-05-27,126,Sorocaba,Moda,Camiseta,1,60,concluido
+1462,2025-04-16,152,Sorocaba,Eletrônicos,Fone,1,150,Cancelado
+1463,2025-02-27,152,Santos,Moda,Tênis,3,280,Cancelado
+1464,2025-09-22,58,Campinas,Moda,Camiseta,1,60,Concluído
+1465,2025-10-02,199,São Paulo,Casa,Panela,3,130,Concluído
+1466,2025-09-21,172,Campinas,Casa,Panela,3,130,Concluído
+1467,2025-09-01,167,Sorocaba,Casa,Panela,1,130,Concluído
+1468,2025-06-13,198,Belo Horizonte,Eletrônicos,Teclado,3,220, CONCLUÍDO 
+1469,2025-01-14,65,Curitiba,Moda,Camiseta,2,60,Concluído
+1470,2025-07-30,128,Campinas,Eletrônicos,Teclado,2,220,concluido
+1471,2025-06-04,67,Santos,Moda,Camiseta,1,60,Concluído
+1472,2025-12-26,90,São Paulo,Casa,Panela,1,130, CONCLUÍDO 
+1473,2025-03-06,5,Belo Horizonte,Moda,Tênis,1,280,Concluído
+1474,2025-11-22,56,Curitiba,Eletrônicos,Teclado,1,220,Concluído
+1475,2025-10-21,5,São Paulo,Moda,Tênis,3,280,Concluído
+1476,2025-03-25,89,Curitiba,Casa,Panela,2,130,Concluído
+1477,2025-08-17,179,São Paulo,Casa,Panela,1,130,Concluído
+1478,2025-05-04,110,Curitiba,Casa,Panela,1,130,Concluído
+1479,2025-02-21,145,Sorocaba,Moda,Tênis,2,280,Cancelado
+1480,2025-07-24,61,Belo Horizonte,Moda,Camiseta,2,60,Concluído
+1481,2025-09-25,10,São Paulo,Moda,Camiseta,2,60,concluido
+1482,2025-04-29,88,Santos,Casa,Luminária,2,90,concluido
+1483,2025-07-10,163,Sorocaba,Casa,Panela,3,130,Concluído
+1484,2025-08-15,121,Curitiba,Moda,Camiseta,1,60,Concluído
+1485,2025-07-29,91,Sorocaba,Moda,Camiseta,2,60,Concluído
+1486,2025-07-27,186,Santos,Eletrônicos,Teclado,1,220,Cancelado
+1487,2025-04-21,185,Santos,Casa,Luminária,3,90,Concluído
+1488,2025-09-19,195,Sorocaba,Moda,Tênis,3,280,Cancelado
+1489,2025-10-16,16,São Paulo,Eletrônicos,Teclado,3,220,concluido
+1490,2025-06-25,84,Curitiba,Moda,Tênis,2,280,Concluído
+1491,2025-09-16,16,Curitiba,Casa,Panela,3,130, CONCLUÍDO 
+1492,2025-09-21,102,Santos,Casa,Luminária,1,90,Cancelado
+1493,2025-01-09,74,Belo Horizonte,Eletrônicos,Teclado,1,220,Concluído
+1494,2025-08-05,189,Santos,Moda,Camiseta,3,60,Concluído
+1495,2025-08-28,76,Sorocaba,Moda,Tênis,3,280,Concluído
+1496,2025-06-24,186,São Paulo,Casa,Panela,1,130,concluido
+1497,2025-07-17,31,Santos,Casa,Panela,1,130,concluido
+1498,2025-04-24,15,Campinas,Moda,Camiseta,2,60, CONCLUÍDO 
+1499,2025-07-06,68,São Paulo,Eletrônicos,Fone,3,150,Concluído
+1500,2025-01-13,90,Recife,Eletrônicos,Teclado,3,220,concluido
+1501,2025-05-09,178,Curitiba,Eletrônicos,Fone,2,150,Concluído
+1502,2025-03-10,138,São Paulo,Eletrônicos,Fone,1,150,Concluído
+1503,2025-03-18,89,Curitiba,Casa,Luminária,2,90,Concluído
+1504,2025-06-05,7,Curitiba,Eletrônicos,Fone,2,150,Concluído
+1505,2025-10-05,22,Campinas,Eletrônicos,Teclado,1,220,Concluído
+1506,2025-04-29,79,Recife,Casa,Luminária,3,90,Concluído
+1507,2025-03-16,119,Sorocaba,Moda,Tênis,1,280,Concluído
+1508,2025-11-08,85,Recife,Moda,Camiseta,1,60, CONCLUÍDO 
+1509,2025-04-29,5,Belo Horizonte,Moda,Tênis,2,280, CONCLUÍDO 
+1510,2025-10-08,158,Santos,Moda,Camiseta,2,60,Cancelado
+1511,2025-09-27,9,Campinas,Moda,Tênis,2,280,Concluído
+1512,2025-10-17,68,São Paulo,Casa,Luminária,3,90,Concluído
+1513,2025-02-07,169,Santos,Eletrônicos,Fone,1,150,Concluído
+1514,2025-04-17,95,São Paulo,Eletrônicos,Teclado,1,220,Concluído
+1515,2025-12-26,54,Recife,Moda,Tênis,2,280,Concluído
+1516,2025-01-04,187,Recife,Casa,Luminária,2,90,Cancelado
+1517,2025-11-18,101,Recife,Moda,Camiseta,3,60,Concluído
+1518,2025-05-31,172,Belo Horizonte,Eletrônicos,Fone,2,150,Concluído
+1519,2025-03-24,38,Curitiba,Moda,Tênis,1,280,Concluído
+1520,2025-07-25,41,Recife,Casa,Luminária,3,90,Concluído
+1521,2025-05-17,53,Santos,Casa,Panela,2,130,Concluído
+1522,2025-06-17,94,Curitiba,Eletrônicos,Teclado,2,220,Cancelado
+1523,2025-04-08,43,São Paulo,Eletrônicos,Teclado,3,220,Concluído
+1524,2025-07-26,99,Santos,Moda,Camiseta,1,60,Concluído
+1525,2025-05-06,27,Campinas,Moda,Tênis,3,280,Cancelado
+1526,2025-02-25,143,Campinas,Eletrônicos,Teclado,3,220,Cancelado
+1527,2025-07-12,33,São Paulo,Casa,Luminária,2,90,Concluído
+1528,2025-06-14,123,Campinas,Moda,Camiseta,1,60,Cancelado
+1529,2025-04-05,8,Belo Horizonte,Casa,Luminária,1,90,Concluído
+1530,2025-10-28,7,Campinas,Casa,Luminária,1,90,Concluído
+1531,2025-06-02,78,Belo Horizonte,Moda,Camiseta,2,60,Concluído
+1532,2025-08-09,6,Sorocaba,Eletrônicos,Fone,1,150, CONCLUÍDO 
+1533,2025-05-09,186,São Paulo,Casa,Panela,2,130,Concluído
+1534,2025-01-13,155,São Paulo,Moda,Camiseta,3,60, CONCLUÍDO 
+1535,2025-03-03,87,São Paulo,Casa,Panela,3,130, CONCLUÍDO 
+1536,2025-01-25,186,Santos,Moda,Camiseta,1,60,Cancelado
+1537,2025-01-14,19,Sorocaba,Casa,Panela,2,130,Concluído
+1538,2025-09-27,160,Recife,Moda,Tênis,2,280,Cancelado
+1539,2025-10-02,56,Belo Horizonte,Casa,Luminária,2,90,Concluído
+1540,2025-06-18,54,Belo Horizonte,Casa,Luminária,2,90,Concluído
+1541,2025-03-09,55,Belo Horizonte,Eletrônicos,Teclado,3,220,Concluído
+1542,2025-09-28,101,São Paulo,Moda,Camiseta,2,60,Concluído
+1543,2025-01-19,31,Recife,Casa,Panela,2,130,Concluído
+1544,2025-06-26,165,Belo Horizonte,Casa,Luminária,1,90,Cancelado
+1545,2025-07-01,194,Curitiba,Eletrônicos,Teclado,3,220,Concluído
+1546,2025-07-23,34,Sorocaba,Moda,Tênis,3,280,Concluído
+1547,2025-03-02,186,Belo Horizonte,Eletrônicos,Fone,1,150,Concluído
+1548,2025-04-05,12,Campinas,Casa,Panela,2,130, CONCLUÍDO 
+1549,2025-07-05,103,Campinas,Eletrônicos,Fone,1,150,concluido
+1550,2025-05-26,188,Sorocaba,Casa,Luminária,3,90,Concluído
+1551,2025-02-14,118,Campinas,Eletrônicos,Fone,3,150,Concluído
+1552,2025-09-18,21,Recife,Casa,Luminária,3,90,Concluído
+1553,2025-04-04,97,Recife,Eletrônicos,Teclado,3,220,Concluído
+1554,2025-08-02,186,Curitiba,Moda,Camiseta,3,60,Concluído
+1555,2025-09-07,91,Recife,Eletrônicos,Fone,2,150,Concluído
+1556,2025-11-10,51,Santos,Casa,Panela,3,130,Concluído
+1557,2025-02-12,131,São Paulo,Casa,Luminária,2,90,concluido
+1558,2025-10-19,190,Belo Horizonte,Casa,Luminária,3,90,Cancelado
+1559,2025-11-07,65,Belo Horizonte,Casa,Luminária,2,90,Concluído
+1560,2025-11-02,13,Santos,Casa,Luminária,2,90,Concluído
+1561,2025-03-10,40,Curitiba,Casa,Luminária,1,90,concluido
+1562,2025-03-31,70,Curitiba,Eletrônicos,Fone,2,150, CONCLUÍDO 
+1563,2025-04-16,118,Sorocaba,Eletrônicos,Fone,3,150,Concluído
+1564,2025-11-29,159,Campinas,Eletrônicos,Teclado,1,220,Concluído
+1565,2025-07-16,198,Recife,Moda,Tênis,2,280,Concluído
+1566,2025-01-12,26,Curitiba,Casa,Panela,3,130,Concluído
+1567,2025-11-01,174,Curitiba,Eletrônicos,Teclado,2,220,concluido
+1568,2025-08-04,169,Santos,Casa,Panela,3,130,Concluído
+1569,2025-09-16,44,Sorocaba,Eletrônicos,Teclado,3,220,concluido
+1570,2025-01-08,38,Belo Horizonte,Casa,Luminária,2,90,concluido
+1571,2025-09-10,19,Santos,Eletrônicos,Fone,3,150, CONCLUÍDO 
+1572,2025-04-11,59,Sorocaba,Eletrônicos,Fone,3,150,concluido
+1573,2025-03-20,62,Curitiba,Casa,Panela,1,130,Concluído
+1574,2025-08-14,9,Belo Horizonte,Eletrônicos,Teclado,1,220,concluido
+1575,2025-04-25,152,Sorocaba,Moda,Tênis,2,280,Concluído
+1576,2025-02-03,65,Recife,Moda,Camiseta,2,60,Concluído
+1577,2025-08-20,180,Curitiba,Eletrônicos,Teclado,3,220,Concluído
+1578,2025-01-02,37,Recife,Casa,Luminária,2,90,Concluído
+1579,2025-02-06,153,Recife,Eletrônicos,Fone,2,150,Cancelado
+1580,2025-12-14,14,São Paulo,Moda,Camiseta,2,60,Concluído
+1581,2025-05-26,198,Campinas,Eletrônicos,Fone,1,150,Concluído
+1582,2025-06-03,100,Recife,Eletrônicos,Teclado,2,220,Concluído
+1583,2025-04-23,28,Recife,Eletrônicos,Teclado,2,220,concluido
+1584,2025-10-31,74,Santos,Eletrônicos,Teclado,2,220,Concluído
+1585,2025-09-12,14,Santos,Eletrônicos,Fone,3,150,Concluído
+1586,2025-01-01,14,Belo Horizonte,Eletrônicos,Teclado,3,220, CONCLUÍDO 
+1587,2025-04-20,5,Belo Horizonte,Eletrônicos,Fone,1,150,Cancelado
+1588,2025-06-21,110,Recife,Moda,Camiseta,2,60, CONCLUÍDO 
+1589,2025-01-11,101,Belo Horizonte,Moda,Camiseta,3,60,Concluído
+1590,2025-12-11,11,Campinas,Casa,Panela,2,130,Cancelado
+1591,2025-12-02,138,Recife,Eletrônicos,Teclado,1,220,Concluído
+1592,2025-05-08,105,Sorocaba,Eletrônicos,Fone,2,150,Concluído
+1593,2025-10-07,51,Belo Horizonte,Moda,Camiseta,2,60,Concluído
+1594,2025-03-19,121,Curitiba,Moda,Tênis,1,280,concluido
+1595,2025-02-05,48,Santos,Moda,Tênis,1,280,Concluído
+1596,2025-04-18,153,Sorocaba,Eletrônicos,Fone,3,150,Concluído
+1597,2025-02-08,15,Recife,Casa,Panela,2,130, CONCLUÍDO 
+1598,2025-07-24,3,Campinas,Moda,Camiseta,2,60,Cancelado
+1599,2025-05-25,38,Santos,Moda,Camiseta,1,60,Concluído
+1446,2025-10-19,169,Curitiba,Moda,Camiseta,1,60,concluido
+1404,2025-07-28,115,Campinas,Moda,Camiseta,3,60,Concluído
+1509,2025-04-29,5,Belo Horizonte,Moda,Tênis,2,280, CONCLUÍDO 
+1455,2025-12-06,99,Belo Horizonte,Moda,Tênis,2,280,concluido
+1201,2025-10-11,29,Curitiba,Eletrônicos,Fone,3,150,Concluído
+1023,2025-03-02,77,Sorocaba,Casa,Luminária,1,90,concluido
+1415,2025-10-15,128,Santos,Eletrônicos,Fone,3,150,Concluído
+1548,2025-04-05,12,Campinas,Casa,Panela,2,130, CONCLUÍDO 
+1066,2025-08-07,34,Sorocaba,Moda,Tênis,1,280,Concluído
+1165,2025-07-20,178,Belo Horizonte,Eletrônicos,Fone,1,150,Concluído
+1334,2025-12-06,119,Belo Horizonte,Moda,Camiseta,3,60,Concluído
+1329,2025-01-31,6,Campinas,Moda,Tênis,3,280,Cancelado
